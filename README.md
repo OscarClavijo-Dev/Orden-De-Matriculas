@@ -1,0 +1,1 @@
+Programa educativo para consolidar conociminetos en Java usando la Programacion Orientada a Objetos, en donde el sistema debe ingresar al sistema registros estudaintiles para matricular a algun programa de la Universidad, todo esto se visualizara e interactuara por consola, se uso java 21
